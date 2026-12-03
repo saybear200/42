@@ -1,6 +1,6 @@
-This project has been created as part of the 42 curriculum by vcoelho
+*This project has been created as part of the 42 curriculum by vcoelho*
 
-Description
+# Description
 
 Libft is a project from the 42 School curriculum. The goal of this project is to create a personal C library by reimplementing several standard C library functions, as well as developing additional utility functions.
 
@@ -8,8 +8,8 @@ Instead of relying on existing library functions, the objective is to understand
 
 The result is a static library called libft.a, which can be reused in future C projects. This project helps develop a deeper understanding of C programming, memory management, pointers, strings, data manipulation, and linked lists.
 
-Instructions
-Compilation
+## Instructions
+### Compilation
 
 To compile the library, clone the repository and navigate to the project directory:
 
@@ -51,13 +51,13 @@ You can then execute your program:
 bash
 ./program
 
-Library Description
+1. **Library Description**
 
 Libft is a custom C library containing reimplementations of standard C library functions and additional utility functions.
 
 All functions are written from scratch and follow the 42 School coding standards (Norminette). The library is organized into different categories to make its functionality easier to understand and maintain.
 
-1. Character Checking and Conversion
+2. **Character Checking and Conversion**
 
 These functions allow checking and converting individual characters.
 
@@ -69,7 +69,8 @@ ft_isascii	Checks whether a character belongs to the ASCII character set.
 ft_isprint	Checks whether a character is printable.
 ft_toupper	Converts a lowercase letter to uppercase.
 ft_tolower	Converts an uppercase letter to lowercase.
-2. String Manipulation
+
+3. **String Manipulation**
 
 These functions provide operations for handling and manipulating strings.
 
@@ -88,7 +89,8 @@ ft_strtrim	Removes specified characters from the beginning and end of a string.
 ft_split	Splits a string into an array of strings using a delimiter.
 ft_strmapi	Applies a function to each character of a string to create a new string.
 ft_striteri	Applies a function to each character of a string using its index.
-3. Memory Manipulation
+
+4. **Memory Manipulation**
 
 These functions handle memory allocation, initialization, copying, and comparison.
 
@@ -100,13 +102,13 @@ ft_memmove	Copies memory safely, including overlapping memory areas.
 ft_memchr	Searches for a byte within a memory area.
 ft_memcmp	Compares two memory areas.
 ft_calloc	Allocates memory and initializes it to zero.
-4. Conversion
+5. **Conversion**
 
 Functions that convert data between different representations.
 
 Function	Description
 ft_atoi	Converts a string into an integer.
-5. File Descriptor Output
+6. **File Descriptor Output**
 
 These functions allow writing characters, strings, and numbers to a specified file descriptor.
 
@@ -115,7 +117,7 @@ ft_putchar_fd	Writes a character to a file descriptor.
 ft_putstr_fd	Writes a string to a file descriptor.
 ft_putendl_fd	Writes a string followed by a newline to a file descriptor.
 ft_putnbr_fd	Writes an integer to a file descriptor.
-6. Linked List Manipulation (Bonus)
+7. **Linked List Manipulation (Bonus)**
 
 The bonus part of Libft introduces singly linked lists through the t_list structure.
 
@@ -152,7 +154,7 @@ Coding standard: 42 Norm
 
 The library is designed to be modular and reusable. Each function has a specific responsibility, making the code easier to maintain, test, and integrate into other projects.
 
-Resources
+# Resources
 
 The following resources were useful during the development of this project:
 
@@ -165,7 +167,7 @@ AI Usage
 
 Artificial Intelligence tools, specifically ChatGPT, were used as supplementary resources during the development of this project.
 
-AI assistance was used for:
+## AI assistance was used for:
 
 Clarifying the behaviour and purpose of certain standard C library functions.
 Understanding concepts such as pointers, memory allocation, linked lists, and string manipulation.
