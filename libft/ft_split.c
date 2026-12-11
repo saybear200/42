@@ -6,7 +6,7 @@
 /*   By: vcoelho <vcoelho@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 15:58:22 by vcoelho           #+#    #+#             */
-/*   Updated: 2026/11/21 16:55:24 by vcoelho          ###   ########.fr       */
+/*   Updated: 2026/11/24 21:38:43 by vcoelho          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -74,21 +74,24 @@ char	**ft_split(char const *s, char c)
 	return (p);
 }
 
-/*int main(int argc, char **argv)
- {
- 	(void) argc;
-	(void)argv;
- 	char const *string = (char const *)argv[1];
- 	char character = argv[2][0];
-	char *s = NULL;
-	char **res = ft_split(s, ' ');
- 	int i = 0;
-	while(res[i])
-	{
-		printf("%s\n", res[i]);
-		i++;
-	}
- 	// printf("%d\n", ft_cwords(string, character));
- 	return(0);
- }
-*/
+// int main(int argc, char **argv)
+// {
+// 	(void) argc;
+// 	char const *string = (char const *)argv[1];
+// 	char character = argv[2][0];
+// 	int i = 0;
+// 	ft_split(NULL, 'f');
+// 	while(ft_split(string, character)[i])
+// 	{
+// 		printf("%s\n", ft_split(string, character)[i]);
+// 		i++;
+// 	}
+// 	// printf("%d\n", ft_cwords(string, character));
+// 	return(0);
+// }
+
+// int main(void)
+// {
+// 	printf("%s\n", *ft_split(NULL, 't'));
+// 	return(0);
+// }

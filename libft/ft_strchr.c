@@ -6,7 +6,7 @@
 /*   By: vcoelho <vcoelho@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/31 11:07:43 by vcoelho           #+#    #+#             */
-/*   Updated: 2026/11/21 09:18:42 by vcoelho          ###   ########.fr       */
+/*   Updated: 2026/11/24 20:20:22 by vcoelho          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ char	*ft_strchr(const char *s, int c)
 		i++;
 	if (s[i] == (char)c)
 		return (&((char *)s)[i]);
-	return(NULL);
+	return (NULL);
 }
 
 // int main(int argc, char **argv)

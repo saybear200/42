@@ -50,6 +50,84 @@ You can then execute your program:
 
 bash
 ./program
+This project has been created as part of the 42 curriculum by vcoelho
+
+Description
+
+Libft is a project from the 42 School curriculum. The goal of this project is to create a personal C library by reimplementing several standard C library functions, as well as developing additional utility functions.
+
+Instead of relying on existing library functions, the objective is to understand how they work internally and recreate their behaviour from scratch.
+
+The result is a static library called libft.a, which can be reused in future C projects. This project helps develop a deeper understanding of C programming, memory management, pointers, strings, data manipulation, and linked lists.
+
+Instructions
+Compilation
+
+To compile the library, clone the repository and navigate to the project directory:
+
+git clone git clone https://github.com/saybear200/42.git
+cd libft
+
+
+Run the following command to compile the library:
+
+make
+
+
+This generates the static library libft.a.
+
+Makefile Commands
+
+The project includes the following Makefile rules:
+
+make: Compiles all source files and creates libft.a.
+make clean: Removes all object files (.o).
+make fclean: Removes object files and the compiled library (libft.a).
+make re: Removes existing compiled files and recompiles the entire library.
+Using the Library
+
+To use Libft in another C project, include the header file:
+
+c
+#include "libft.h"
+
+
+Compile your program by linking the library:
+
+bash
+cc main.c -L. -lft -I. -o program
+
+
+You can then execute your program:
+
+bash
+./program
+
+Library Description
+
+Libft is a custom C library containing reimplementations of standard C library functions and additional utility functions.
+
+All functions are written from scratch and follow the 42 School coding standards (Norminette). The library is organized into different categories to make its functionality easier to understand and maintain.
+
+1. Character Checking and Conversion
+
+These functions allow checking and converting individual characters.
+
+Function	Description
+ft_isalpha	Checks whether a character is an alphabetic letter.
+ft_isdigit	Checks whether a character is a digit (0-9).
+ft_isalnum	Checks whether a character is alphanumeric.
+ft_isascii	Checks whether a character belongs to the ASCII character set.
+ft_isprint	Checks whether a character is printable.
+ft_toupper	Converts a lowercase letter to uppercase.
+ft_tolower	Converts an uppercase letter to lowercase.
+2. String Manipulation
+
+These functions provide operations for handling and manipulating strings.
+
+Function	Description
+ft_strlen	Calculates the length of a string.
+ft_strchr	Searches for the first occurrence of a character in a string.
 
 1. **Library Description**
 

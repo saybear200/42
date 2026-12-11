@@ -6,7 +6,7 @@
 /*   By: vcoelho <vcoelho@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 08:45:59 by vcoelho           #+#    #+#             */
-/*   Updated: 2026/11/21 08:58:08 by vcoelho          ###   ########.fr       */
+/*   Updated: 2026/11/24 20:09:14 by vcoelho          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,14 +15,13 @@
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *),
 void (*del)(void *))
 {
-	if(!f)
-		return(NULL);
 	t_list	*h;
 	t_list	*node;
-	
 	void	*content;
 
 	h = NULL;
+	if (!f)
+		return (NULL);
 	while (lst)
 	{
 		content = f(lst->content);

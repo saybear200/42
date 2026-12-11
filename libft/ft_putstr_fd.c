@@ -6,7 +6,7 @@
 /*   By: vcoelho <vcoelho@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 15:29:03 by vcoelho           #+#    #+#             */
-/*   Updated: 2026/11/21 09:15:46 by vcoelho          ###   ########.fr       */
+/*   Updated: 2026/11/24 20:11:15 by vcoelho          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 void	ft_putstr_fd(char *s, int fd)
 {
-	if(!s || !fd)
+	if (!s || !fd)
 		return ;
 	write(fd, s, ft_strlen(s));
 }

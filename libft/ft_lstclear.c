@@ -6,7 +6,7 @@
 /*   By: vcoelho <vcoelho@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 08:46:19 by vcoelho           #+#    #+#             */
-/*   Updated: 2026/11/21 08:48:11 by vcoelho          ###   ########.fr       */
+/*   Updated: 2026/11/24 20:10:31 by vcoelho          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ void	ft_lstclear(t_list **lst, void (*del)(void *))
 	t_list	*element;
 	t_list	*next;
 
-	if(!lst || !del)
+	if (!lst || !del)
 		return ;
 	element = *lst;
 	while (element != NULL)
