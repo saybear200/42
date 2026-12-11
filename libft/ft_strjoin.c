@@ -29,17 +29,11 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	p = malloc(s1size + s2size + 1);
 	if (!p)
 		return (NULL);
-	while (s1[i])
-	{
-		p[i] = s1[i];
-		i++;
-	}
+	while (s1[i++])
+		p[i - 1] = s1[i - 1];
 	i = 0;
-	while (s2[i])
-	{
-		p[s1size + i] = s2[i];
-		i++;
-	}
+	while (s2[i++])
+		p[s1size + i - 1] = s2[i - 1];
 	p[s1size + i] = '\0';
 	return (p);
 }
