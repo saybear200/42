@@ -20,8 +20,8 @@ char	*ft_strtrim(char const *s1, char const *set)
 	int		i;
 	char	*str;
 
-	if(!s1 || !set)
-			return(NULL);
+	if (!s1 || !set)
+		return (NULL);
 	size_s1 = ft_strlen((char *)s1);
 	start = 0;
 	i = 0;
@@ -33,11 +33,8 @@ char	*ft_strtrim(char const *s1, char const *set)
 	str = malloc(sizeof(char) * (str_size + 1));
 	if (!str)
 		return (NULL);
-	while (i < str_size)
-	{
-		str[i] = s1[start + i];
-		i++;
-	}
+	while (i++ < str_size)
+		str[i - 1] = s1[start + i - 1];
 	str[i] = '\0';
 	return (str);
 }
